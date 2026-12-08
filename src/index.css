@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. */
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    /* Team Theme Primary: #2138df */
+    --primary: 233 77.4% 50.2%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Team Theme Neutral: #e1e1e1 */
+    --secondary: 0 0% 88.2%;
+    --secondary-foreground: 233 77.4% 20%;
+
+    --muted: 0 0% 93%;
+    --muted-foreground: 215 16% 40%;
+
+    /* Team Theme Accent: #dc831c */
+    --accent: 32.2 77.4% 48.6%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 88.2%;
+    --input: 0 0% 88.2%;
+    --ring: 233 77.4% 50.2%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 233 45% 10%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 233 77.4% 50.2%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 32.2 77.4% 48.6%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 88.2%;
+    --sidebar-ring: 233 77.4% 50.2%;
+  }
+
+  .dark {
+    --background: 224 40% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 224 35% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 224 35% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 233 77.4% 50.2%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 0 0% 20%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 224 25% 18%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 32.2 77.4% 48.6%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 25%;
+    --input: 0 0% 25%;
+    --ring: 233 77.4% 50.2%;
+    --sidebar-background: 224 45% 7%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 233 77.4% 50.2%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 32.2 77.4% 48.6%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 0 0% 25%;
+    --sidebar-ring: 233 77.4% 50.2%;
+  }
+}
+
+/* Custom Palette Overrides for Team Theme (#2138df Primary, #dc831c Accent, #e1e1e1 Gray) */
+.bg-blue-600, .bg-blue-700, .bg-indigo-600 {
+  background-color: #2138df !important;
+}
+.hover\:bg-blue-700:hover, .hover\:bg-blue-800:hover, .hover\:bg-indigo-700:hover {
+  background-color: #182bbd !important;
+}
+.text-blue-600, .text-blue-500, .text-indigo-600 {
+  color: #2138df !important;
+}
+.border-blue-500, .border-blue-600, .border-indigo-500 {
+  border-color: #2138df !important;
+}
+
+.bg-amber-500, .bg-amber-600, .bg-orange-500 {
+  background-color: #dc831c !important;
+}
+.hover\:bg-amber-600:hover, .hover\:bg-amber-700:hover, .hover\:bg-orange-600:hover {
+  background-color: #b96a12 !important;
+}
+.text-amber-500, .text-amber-600, .text-orange-500 {
+  color: #dc831c !important;
+}
+.border-amber-500, .border-amber-600, .border-orange-500 {
+  border-color: #dc831c !important;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
